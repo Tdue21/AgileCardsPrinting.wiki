@@ -3,13 +3,13 @@
 This wiki deals with how to install, configure and use the application PrintIssueCards.
 
 ## Content
-* [Introduction](#Introduction)
-* [Installation](/install.md/)
-* [Configuration](/config.md/)
+* [Introduction](home#markdown-header-Introduction)
+* [Installation](install)
+* [Configuration](config)
 * [Usage]()
-* [Release History](/history.md/)
+* [Release History](history)
 
-<h2 id="introduction">Introduction</h2>
+##Introduction
 
 PrintIssueCards is a simple application for retrieving a list of issues from an issue tracker (currently only [Jira](https://www.atlassian.com/software/jira) is supported) and present these in a printable format. 
 
