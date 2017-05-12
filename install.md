@@ -4,4 +4,4 @@ Grab the latest version from [here](https://bitbucket.org/tdue21/printissuecards
 
 Once the application is configured, a list of favorite filters for the configured user will be shown. 
 
-[Back](home)
+[Back](Home)

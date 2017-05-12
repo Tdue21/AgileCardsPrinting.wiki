@@ -3,7 +3,7 @@
 This wiki deals with how to install, configure and use the application PrintIssueCards.
 
 ## Content
-* [Introduction](home#markdown-header-Introduction)
+* [Introduction](Home#markdown-header-Introduction)
 * [Installation](install)
 * [Configuration](config)
 * [Usage]()
