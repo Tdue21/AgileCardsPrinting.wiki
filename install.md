@@ -1,7 +1,17 @@
 ## Installation 
-Grab the latest version from [here](https://bitbucket.org/tdue21/printissuecards/downloads/PrintIssueCards-1.0.28.zip) and unpack into any folder. 
+Grab the latest version from [here][link] and unpack it into any new folder where you can find it. 
+
+![Zip file content](ZipFileContent.png)
+
+Once unpacked, start the application _PrintIssueCards.exe_.
+
+The first time, an error will occur: 
+
+![First time error](FirstTimeError.png)
+
+Click the _Settings_ button and configure the application. 
 
 
-Once the application is configured, a list of favorite filters for the configured user will be shown. 
+[Back](Home) | [Next](Config)
 
-[Back](Home)
+[link]: https://bitbucket.org/tdue21/printissuecards/downloads/PrintIssueCards-1.0.28.zip
