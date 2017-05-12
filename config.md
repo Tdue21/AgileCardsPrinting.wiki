@@ -13,4 +13,4 @@ Start the application and click the Settings button.
 * **Custom Field 3**: Name of third custom field.
 * **Custom Field 4**: Name of fourth custom field.
 
-[Back](/home.md/)
+[Back](home)
