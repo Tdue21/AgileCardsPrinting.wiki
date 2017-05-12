@@ -1,13 +1,13 @@
 ## Installation 
 Grab the latest version from [here][link] and unpack it into any new folder where you can find it. 
 
-![Zip file content](ZipFileContent.png)
+![Zip file content](ZipFileContent.PNG)
 
 Once unpacked, start the application _PrintIssueCards.exe_.
 
 The first time, an error will occur: 
 
-![First time error](FirstTimeError.png)
+![First time error](FirstTimeError.PNG)
 
 Click the _Settings_ button and configure the application. 
 
