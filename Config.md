@@ -1,7 +1,7 @@
 # Configuration
 Start the application and click the Settings button. 
 
-![Settings windows](SettingsView.png "The settings dialog")
+![Settings windows](images/SettingsView.png "The settings dialog")
 
 * **Host Address**: The address of the Jira instance. 
 * **User Id**: User id for authenticating with Jira. 
