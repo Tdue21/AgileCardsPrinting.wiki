@@ -5,20 +5,13 @@ This wiki deals with how to install, configure and use the application PrintIssu
 # Content
 [TOC]
 
-* [Introduction](Home#markdown-header-introduction)
-    * [Roadmap](Home#markdown-header-roadmap)
-* [Installation](Home#markdown-header-install)
-* [Configuration](Home#markdown-header-configuration)
-* [Usage](Home#markdown-header-usage)
-* [Release History](Home#markdown-header-release-history)
-
 # Introduction
 
-PrintIssueCards is a simple application for retrieving a list of issues from an issue tracker (currently only [Jira](jira) is supported) and present these in a printable format. 
+PrintIssueCards is a simple application for retrieving a list of issues from an issue tracker (currently only [Jira][jira] is supported) and present these in a printable format. 
 
 These cards can then be printed and cut apart in order to use with any kind of physical agile board, like Scrum or Kanban. 
 
-![Main window](images/MainView.png "The main window")
+![The main window](images/MainView.png "The main window")
 
 ## Roadmap
 
@@ -27,6 +20,8 @@ These are some of the features and improvements I wish to implement, in no speci
 * Proper Installer (Issue #1).
 * Replace ReportViewer with something that is more native WPF (Issue #2).
 * Implement support for other Issue Trackers. 
+
+See the [issue tracker][issues] for more issues and tasks. 
 
 # Installation 
 Grab the latest version from [here][link] and unpack it into any new folder where you can find it. 
@@ -117,14 +112,21 @@ Click the button _Execute_ and the issues will be presented in a preview window 
 
 # Release History
 
-## 1.0.28 - First public Release - 2017-05-12 - Commit 3b521d9
+## 1.0.28 - First public Release
+**Release Date**: 2017-05-12
+
+**Commit**: 3b521d9
+
+**Release Notes**
 * Support for Jira Issue Tracker.
 * Select issues from favorite filter, list of keys or JQL expression. 
 * Preview list of issues, and select sub-set. 
 * View issue cards and then export to e.g. PDF or print out. 
 
+[Up](#markdown-header-welcome)
 
 [link]: https://bitbucket.org/tdue21/printissuecards/downloads/PrintIssueCards-1.0.28.zip
 [jira]: https://www.atlassian.com/software/jira
 [vs2017]: https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15#
 [plugin]: https://marketplace.visualstudio.com/items?itemName=SqlReportingServices.MicrosoftRdlcReportDesignerforVisualStudio-18001
+[issues]: https://bitbucket.org/tdue21/printissuecards/issues?status=new&status=open
