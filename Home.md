@@ -23,6 +23,8 @@ These are some of the features and improvements I wish to implement, in no speci
 
 See the [issue tracker][issues] for more issues and tasks. 
 
+[Up](#markdown-header-welcome)
+
 # Installation 
 Grab the latest version from [here][link] and unpack it into any new folder where you can find it. 
 
@@ -35,6 +37,9 @@ The first time, an error will occur:
 ![First time error](images/FirstTimeError.png)
 
 Click the _Settings_ button and configure the application. 
+
+
+[Up](#markdown-header-welcome)
 
 # Configuration
 Start the application and click the Settings button. 
@@ -56,6 +61,9 @@ The application comes with a default report, which should be usable for most. If
 
 In principle, this can be done with a text editor, but I would suggest an editor that can handle .rdlc files. To my knowledge that would only be Visual Studio (E.g. [Visual Studio 2017 Community][vs2017] with this [plugin][plugin]).
 If anyone has any knowledge of other editors, free or commercial, please let me know. 
+
+
+[Up](#markdown-header-welcome)
 
 # Usage
 
@@ -107,8 +115,7 @@ Click the button _Execute_ and the issues will be presented in a preview window 
 
 ![Preview window](images/CardPreview.png)
 
-
-
+[Up](#markdown-header-welcome)
 
 # Release History
 
@@ -118,6 +125,7 @@ Click the button _Execute_ and the issues will be presented in a preview window 
 **Commit**: 3b521d9
 
 **Release Notes**
+
 * Support for Jira Issue Tracker.
 * Select issues from favorite filter, list of keys or JQL expression. 
 * Preview list of issues, and select sub-set. 
