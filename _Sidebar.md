@@ -14,6 +14,6 @@
   - [The preview list](https://github.com/Tdue21/AgileCardsPrinting/wiki#the-preview-list)
   - [Preview Window](https://github.com/Tdue21/AgileCardsPrinting/wiki#preview-window)
 - [Release History](https://github.com/Tdue21/AgileCardsPrinting/wiki#release-history)
-  - [1.0.28 - First public release](https://github.com/Tdue21/AgileCardsPrinting/wiki#introduction)
+  - [1.0.28 - First public release](https://github.com/Tdue21/AgileCardsPrinting/wiki#1028---first-public-release)
 
 
