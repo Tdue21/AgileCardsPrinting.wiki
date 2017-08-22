@@ -70,6 +70,7 @@ If anyone has any knowledge of other editors, free or commercial, please let me 
 ## Search for issues
 
 There are three ways of finding issues to print. These are: 
+
 * [Favorite Filter](Usage#markdown-header-Favorite-filter)
 * [List of keys](Usage#markdown-header-List-of-keys)
 * [JQL expression](Usage#markdown-header-JQL-expressions). 
