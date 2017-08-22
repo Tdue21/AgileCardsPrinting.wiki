@@ -71,7 +71,7 @@ There are three ways of finding issues to print. These are:
 
 * [Favorite Filter](#favorite-filter)
 * [List of keys](#list-of-keys)
-* [JQL expression](#jql-expressions). 
+* [JQL expression](#jql-expression). 
 
 ### Favorite filter
 
