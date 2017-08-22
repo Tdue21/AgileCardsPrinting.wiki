@@ -21,7 +21,7 @@ These are some of the features and improvements I wish to implement, in no speci
 
 See the [issue tracker][issues] for more issues and tasks. 
 
-[Up](#markdown-header-welcome)
+[Up](#welcome)
 
 # Installation 
 Grab the latest version from [here][link] and unpack it into any new folder where you can find it. 
@@ -37,7 +37,7 @@ The first time, an error will occur:
 Click the _Settings_ button and configure the application. 
 
 
-[Up](#markdown-header-welcome)
+[Up](#welcome)
 
 # Configuration
 Start the application and click the Settings button. 
@@ -61,7 +61,7 @@ In principle, this can be done with a text editor, but I would suggest an editor
 If anyone has any knowledge of other editors, free or commercial, please let me know. 
 
 
-[Up](#markdown-header-welcome)
+[Up](#welcome)
 
 # Usage
 
@@ -114,7 +114,8 @@ Click the button _Execute_ and the issues will be presented in a preview window 
 
 ![Preview window](images/CardPreview.png)
 
-[Up](#markdown-header-welcome)
+[Up](#welcome)
+
 
 # Release History
 
@@ -130,7 +131,7 @@ Click the button _Execute_ and the issues will be presented in a preview window 
 * Preview list of issues, and select sub-set. 
 * View issue cards and then export to e.g. PDF or print out. 
 
-[Up](#markdown-header-welcome)
+[Up](#welcome)
 
 [link]: https://bitbucket.org/tdue21/printissuecards/downloads/PrintIssueCards-1.0.28.zip
 [jira]: https://www.atlassian.com/software/jira
