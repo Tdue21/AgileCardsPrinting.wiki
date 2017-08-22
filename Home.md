@@ -2,8 +2,6 @@
 
 This wiki deals with how to install, configure and use the application PrintIssueCards.
 
-# Content
-[TOC]
 
 # Introduction
 
