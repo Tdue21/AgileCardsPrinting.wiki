@@ -11,9 +11,9 @@
     - [Favorite filters](https://github.com/Tdue21/AgileCardsPrinting/wiki#favorite-filter)
     - [List of keys](https://github.com/Tdue21/AgileCardsPrinting/wiki#list-of-keys)
     - [JQL expression](https://github.com/Tdue21/AgileCardsPrinting/wiki#jql-expression)
-  - [The preview list](https://github.com/Tdue21/AgileCardsPrinting/wiki#introduction)
-  - [Preview Windows](https://github.com/Tdue21/AgileCardsPrinting/wiki#introduction)
-- [Release History](https://github.com/Tdue21/AgileCardsPrinting/wiki#introduction)
+  - [The preview list](https://github.com/Tdue21/AgileCardsPrinting/wiki#the-preview-list)
+  - [Preview Window](https://github.com/Tdue21/AgileCardsPrinting/wiki#preview-window)
+- [Release History](https://github.com/Tdue21/AgileCardsPrinting/wiki#release-history)
   - [1.0.28 - First public release](https://github.com/Tdue21/AgileCardsPrinting/wiki#introduction)
 
 
